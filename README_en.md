@@ -709,6 +709,6 @@ Studio Ghibli is a globally recognized animation brand with numerous fans not on
 ## Contact
 - GitHub: https://github.com/annyeongeee
 - Email: annyeong.dev@gmail.com
-- LinkedIn: https://www.linkedin.com/in/annyeongee/
+- LinkedIn: https://www.linkedin.com/in/annyeongeee/
 
 <br/><br/><br/>
