@@ -1,5 +1,5 @@
 ###### Other Language
-[English](https://github.com/annyeongee/project-ghibli/blob/main/README_en.md) | [한국어](https://github.com/annyeongee/project-ghibli/blob/main/README.md) | [日本語](https://github.com/annyeongee/project-ghibli/blob/main/README_ja.md)
+[English](https://github.com/annyeongeee/project-ghibli/blob/main/README_en.md) | [한국어](https://github.com/annyeongeee/project-ghibli/blob/main/README.md) | [日本語](https://github.com/annyeongeee/project-ghibli/blob/main/README_ja.md)
 
 <br/><br/><br/>
 
@@ -14,7 +14,7 @@
 <br/><br/><br/>
 
 ## Link
-- ライブサイト: https://annyeongee.github.io/project-ghibli/index_jp.html
+- ライブサイト: https://annyeongeee.github.io/project-ghibli/index_jp.html
 - 企画書 (Figma Slide): https://www.figma.com/deck/RX7PbBWflA6PiqhygjYwkZ
 - デザインモックアップ (Figma): https://www.figma.com/design/78zRSUtttwvSDBZHKXUwP8/project-ghibli?m=auto&t=y4JyuIv1TENEOeXH-1
 
@@ -220,7 +220,7 @@
 
 <br/>
 
-### [Main Page](https://annyeongee.github.io/project-ghibli/index_jp.html)
+### [Main Page](https://annyeongeee.github.io/project-ghibli/index_jp.html)
 
 <details>
   <summary>Click to expand</summary>
@@ -397,7 +397,7 @@
 
 <br/>
 
-### [Sub Page: 会社情報](https://annyeongee.github.io/project-ghibli/pages_jp/ghibli-data_jp.html)
+### [Sub Page: 会社情報](https://annyeongeee.github.io/project-ghibli/pages_jp/ghibli-data_jp.html)
 
 <details>
   <summary>Click to expand</summary>
@@ -428,7 +428,7 @@
 
 <br/>
 
-### [Sub Page: ジブリ便り](https://annyeongee.github.io/project-ghibli/pages_jp/ghibli-news_jp.html)
+### [Sub Page: ジブリ便り](https://annyeongeee.github.io/project-ghibli/pages_jp/ghibli-news_jp.html)
 
 <details>
   <summary>Click to expand</summary>
@@ -461,7 +461,7 @@
 
 <br/>
 
-### [Sub Page: ジブリイベント](https://annyeongee.github.io/project-ghibli/pages_jp/ghibi-event_jp.html)
+### [Sub Page: ジブリイベント](https://annyeongeee.github.io/project-ghibli/pages_jp/ghibi-event_jp.html)
 
 <details>
   <summary>Click to expand</summary>
@@ -503,7 +503,7 @@
 
 <br/>
 
-### [Sub Page: ジブリ作品見回り](https://annyeongee.github.io/project-ghibli/pages_kr/movie-list.html)
+### [Sub Page: ジブリ作品見回り](https://annyeongeee.github.io/project-ghibli/pages_kr/movie-list.html)
 
 <details>
   <summary>Click to expand</summary>
@@ -535,7 +535,7 @@
 
 <br/>
 
-### [Sub Page: 君たちはどう生きるか](https://annyeongee.github.io/project-ghibli/pages_kr/movie27.html)
+### [Sub Page: 君たちはどう生きるか](https://annyeongeee.github.io/project-ghibli/pages_kr/movie27.html)
 
 <details>
   <summary>Click to expand</summary>
@@ -582,7 +582,7 @@
 
 <br/>
 
-### [Sub Page: 現実中のジブリ](https://annyeongee.github.io/project-ghibli/pages_jp/total-ghibli_jp.html)
+### [Sub Page: 現実中のジブリ](https://annyeongeee.github.io/project-ghibli/pages_jp/total-ghibli_jp.html)
 
 <details>
   <summary>Click to expand</summary>
@@ -604,7 +604,7 @@
 
 <br/>
 
-### [Sub Page: ジブリパーク](https://annyeongee.github.io/project-ghibli/pages_jp/ghibli-park_jp.html)
+### [Sub Page: ジブリパーク](https://annyeongeee.github.io/project-ghibli/pages_jp/ghibli-park_jp.html)
 
 <details>
   <summary>Click to expand</summary>
@@ -628,7 +628,7 @@
 
 <br/>
 
-### [Sub Page: ジブリ美術館](https://annyeongee.github.io/project-ghibli/pages_jp/ghibli-museum_jp.html)
+### [Sub Page: ジブリ美術館](https://annyeongeee.github.io/project-ghibli/pages_jp/ghibli-museum_jp.html)
 
 <details>
   <summary>Click to expand</summary>
@@ -652,7 +652,7 @@
 
 <br/>
 
-### [Sub Page: Q&A](https://annyeongee.github.io/project-ghibli/pages_kr/ghibli-QnA.html)
+### [Sub Page: Q&A](https://annyeongeee.github.io/project-ghibli/pages_kr/ghibli-QnA.html)
 
 <details>
   <summary>Click to expand</summary>
@@ -707,7 +707,7 @@
 <br/>
 
 ## Contact
-- GitHub: https://github.com/annyeongee
+- GitHub: https://github.com/annyeongeee
 - Email: annyeong.dev@gmail.com
 - LinkedIn: https://www.linkedin.com/in/annyeongee/
 
